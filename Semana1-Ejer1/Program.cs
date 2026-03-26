@@ -19,8 +19,8 @@ namespace Semana1_Ejer1
                 Console.WriteLine("1. Calcular área y perímetro de un rectángulo");
                 Console.WriteLine("2. Calcular área de un triángulo");
                 Console.WriteLine("3. Verificar si un año es bisiesto");
-                Console.WriteLine("4. Calculadora simple (una operación)");
-                Console.WriteLine("5. Calculadora continua (múltiples operaciones)");
+                Console.WriteLine("4. Calculadora simple");
+                Console.WriteLine("5. Calculadora continua");
                 Console.WriteLine("6. Salir");
                 Console.Write("\nSeleccione una opción: ");
 
