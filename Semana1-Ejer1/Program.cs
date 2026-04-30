@@ -54,7 +54,7 @@ namespace Semana1_Ejer1
 
                 if (continuar && opcion != "6")
                 {
-                    Console.WriteLine("\nPresione cualquier tecla para continuar...");
+                    Console.WriteLine("\nPresione cualquier tecla para continuar:");
                     Console.ReadKey();
                 }
             }
